@@ -4,7 +4,7 @@ export default function loading(){
     return(
         <View style = {Style.container}>
             <Text>
-                Só Alegria
+                Só Alegriaf
             </Text>
         </View>
     )
